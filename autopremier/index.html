@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AutoPremier | Oficina mecânica em Afogados, Recife</title>
+<meta name="description" content="AutoPremier: oficina mecânica em Afogados, Recife (PE). Direção hidráulica, motor, suspensão e revisão preventiva. Mais de 18 anos cuidando do seu carro. Orçamento pelo WhatsApp (81) 98172-1796.">
+<meta name="theme-color" content="#121214">
+<link rel="icon" href="assets/logo-autopremier.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="assets/logo-autopremier.jpg">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="AutoPremier | Oficina mecânica em Afogados, Recife">
+<meta property="og:description" content="Direção hidráulica, motor, suspensão e revisão preventiva. Mais de 18 anos cuidando do seu carro.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1723099971299-3789db53604c?w=1200&h=630&fit=crop&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "AutoPremier Serviços Automotivos",
+  "description": "Oficina mecânica em Afogados, Recife: direção hidráulica, motor, suspensão e revisão preventiva.",
+  "telephone": "+55 81 98172-1796",
+  "url": "https://movatak23.github.io/sites-recife/autopremier/",
+  "image": "https://movatak23.github.io/sites-recife/autopremier/assets/logo-autopremier.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua São Miguel, 532",
+    "addressLocality": "Recife",
+    "addressRegion": "PE",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Recife",
+  "sameAs": ["https://instagram.com/autopremieroficina"]
+}
+</script>
+
+<style>
+:root{
+  --wine:#930a28;
+  --red:#d01a3c;
+  --red-2:#e8274b;
+  --ink:#0e0e10;
+  --graphite:#161618;
+  --graphite-2:#1f1f22;
+  --steel:#2c2c30;
+  --line:rgba(255,255,255,.10);
+  --on-dark:#f2f1ee;
+  --on-dark-2:#c9c7c2;
+  --paper:#f4f2ee;
+  --text:#1d1d1f;
+  --muted:#45454a;
+  --title:"Oswald", "Arial Narrow", system-ui, sans-serif;
+  --body:"Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1200px;
+  --pad:clamp(20px,5vw,48px);
+  --radius:6px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.6;color:var(--on-dark);background:var(--graphite);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--title);font-weight:700;line-height:1.08;margin:0;letter-spacing:.005em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--red-2);outline-offset:3px}
+
+/* carbono sutil */
+.carbon{
+  background-color:var(--graphite);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255,255,255,.018) 0 2px, transparent 2px 6px),
+    repeating-linear-gradient(-45deg, rgba(0,0,0,.22) 0 2px, transparent 2px 6px);
+}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--title);font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--red-2)}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--red);display:block}
+.on-light .eyebrow{color:var(--wine)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 26px;border-radius:var(--radius);font-family:var(--title);font-weight:600;font-size:18px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease, background .2s ease, box-shadow .2s ease;cursor:pointer;border:0}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 30px -10px rgba(208,26,60,.7)}
+.btn-red:hover{background:var(--red-2);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--on-dark);border:2px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
+
+/* header */
+.header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(14,14,16,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{height:52px;width:auto}
+.nav{display:flex;gap:28px}
+.nav a{text-decoration:none;font-weight:600;font-size:16px;color:var(--on-dark-2);transition:color .2s}
+.nav a:hover{color:#fff}
+.header .btn{min-height:46px;padding:10px 18px;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 72px;background:#1a1a1c;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:grayscale(.35) contrast(1.08) brightness(.8)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg, rgba(14,14,16,.55) 0%, rgba(14,14,16,.35) 35%, rgba(14,14,16,.92) 85%, var(--graphite) 100%),
+  linear-gradient(90deg, rgba(14,14,16,.85) 0%, rgba(14,14,16,.2) 70%),
+  linear-gradient(0deg, rgba(147,10,40,.18), rgba(147,10,40,.18))}
+.hero .wrap{position:relative;width:100%}
+.hero h1{font-size:clamp(46px,8.4vw,104px);text-transform:uppercase;max-width:12ch;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:var(--red-2)}
+.hero .lead{font-size:clamp(19px,2vw,22px);color:var(--on-dark-2);max-width:34ch;margin-bottom:34px}
+.hero .lead strong{color:#fff;font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:22px;font-size:16px;color:var(--on-dark-2);display:flex;align-items:center;gap:8px}
+.hero-note svg{width:18px;height:18px;color:var(--red-2)}
+
+/* faixa de prova */
+.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink)}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.proof-item{padding:36px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.proof-item + .proof-item{border-left:1px solid var(--line)}
+.proof-num{font-family:var(--title);font-weight:700;font-size:clamp(40px,5vw,60px);line-height:1;color:#fff}
+.proof-num span{color:var(--red-2)}
+.proof-label{text-wrap:balance;font-size:16px;color:var(--on-dark-2);font-weight:500;max-width:18ch}
+
+/* seções */
+section{scroll-margin-top:80px}
+.section{padding:clamp(72px,10vw,120px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(40px,6vw,64px)}
+.section-head h2{font-size:clamp(32px,5.2vw,60px);text-transform:uppercase;margin:16px 0 18px}
+.section-head p{color:var(--on-dark-2);font-size:19px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .eyebrow{justify-content:center}
+
+/* especialidades */
+.specs{display:grid;gap:22px}
+.spec{display:grid;grid-template-columns:1.1fr 1fr;background:var(--graphite-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;min-height:380px}
+.spec:nth-child(even){grid-template-columns:1fr 1.1fr}
+.spec:nth-child(even) .spec-media{order:2}
+.spec-media{position:relative;background:#2a2a2e;min-height:260px}
+.spec-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3) contrast(1.05);transition:transform .8s ease}
+.spec:hover .spec-media img{transform:scale(1.04)}
+.spec-media::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg, rgba(147,10,40,.22), rgba(14,14,16,.05))}
+.spec-num{position:absolute;left:20px;bottom:14px;z-index:1;font-family:var(--title);font-weight:700;font-size:76px;line-height:1;color:rgba(255,255,255,.9);text-shadow:0 4px 24px rgba(0,0,0,.5)}
+.spec-body{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.spec-icon{width:54px;height:54px;border:1.5px solid rgba(232,39,75,.55);border-radius:50%;display:grid;place-items:center;color:var(--red-2)}
+.spec-icon svg{width:28px;height:28px}
+.spec h3{font-size:clamp(30px,3.4vw,42px);text-transform:uppercase}
+.spec p{color:var(--on-dark-2)}
+.spec ul{list-style:none;padding:0;margin:4px 0 6px;display:grid;gap:8px}
+.spec li{display:flex;gap:10px;align-items:flex-start;color:var(--on-dark);font-weight:500}
+.spec li svg{width:20px;height:20px;flex:none;margin-top:4px;color:var(--red-2)}
+.link-wa{display:inline-flex;align-items:center;gap:8px;font-family:var(--title);font-weight:600;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;color:#fff;border-bottom:2px solid var(--red);padding-bottom:3px;align-self:flex-start;transition:gap .2s}
+.link-wa:hover{gap:14px}
+.link-wa svg{width:18px;height:18px}
+
+/* como funciona */
+.how{background:var(--paper);color:var(--text)}
+.how .section-head p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:34px 30px 32px;border-top:4px solid var(--wine);box-shadow:0 18px 40px -28px rgba(0,0,0,.35)}
+.step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.step-n{font-family:var(--title);font-weight:700;font-size:56px;line-height:1;color:var(--wine)}
+.step-top svg{width:36px;height:36px;color:#2b2b2f}
+.step h3{font-size:24px;text-transform:uppercase;margin-bottom:10px;color:#111}
+.step p{color:var(--muted)}
+.how-cta{margin-top:44px;display:flex;justify-content:center}
+
+/* diferenciais */
+.diff-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.diff-photo{position:relative;border-radius:var(--radius);overflow:hidden;background:#2a2a2e;aspect-ratio:4/5}
+.diff-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.25) contrast(1.05)}
+.diff-badge{position:absolute;left:0;bottom:0;background:var(--red);padding:22px 26px;font-family:var(--title);text-transform:uppercase}
+.diff-badge strong{display:block;font-size:56px;line-height:1}
+.diff-badge span{font-size:16px;letter-spacing:.08em;font-weight:500}
+.diff-list{display:grid;gap:0;margin-top:8px}
+.diff{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid var(--line)}
+.diff:first-child{border-top:1px solid var(--line)}
+.diff svg{width:34px;height:34px;color:var(--red-2);margin-top:2px}
+.diff h3{font-size:23px;text-transform:uppercase;margin-bottom:6px}
+.diff p{color:var(--on-dark-2)}
+
+/* FAQ */
+.faq{background:var(--ink)}
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--graphite-2);border:1px solid var(--line);border-radius:var(--radius)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 24px;font-family:var(--title);font-weight:600;font-size:21px;letter-spacing:.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:transform .25s, background .25s}
+.faq summary .plus svg{width:16px;height:16px}
+.faq details[open] summary .plus{transform:rotate(45deg);background:var(--red);border-color:var(--red)}
+.faq .answer{padding:0 24px 24px;color:var(--on-dark-2)}
+
+/* local */
+.local-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:stretch}
+.info-list{display:grid;gap:24px;margin:30px 0 34px}
+.info{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
+.info .ico{width:48px;height:48px;border-radius:50%;background:rgba(208,26,60,.12);display:grid;place-items:center;color:var(--red-2)}
+.info .ico svg{width:24px;height:24px}
+.info h3{font-size:18px;text-transform:uppercase;letter-spacing:.08em;color:var(--on-dark-2);font-weight:600;margin-bottom:4px}
+.info p{font-size:19px;color:#fff;font-weight:500}
+.info a{text-decoration:none}
+.map{border-radius:var(--radius);overflow:hidden;background:#232326;min-height:380px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.85) invert(.9) contrast(.9)}
+.local-cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* CTA final */
+.final{position:relative;padding:clamp(90px,12vw,150px) 0;text-align:center;overflow:hidden;background:#1a1a1c}
+.final-bg{position:absolute;inset:0}
+.final-bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(.4) brightness(.7)}
+.final-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg, rgba(14,14,16,.9), rgba(147,10,40,.55))}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(40px,6.6vw,84px);text-transform:uppercase;max-width:14ch;margin:18px auto 20px}
+.final p{font-size:20px;color:var(--on-dark-2);max-width:40ch;margin:0 auto 36px}
+.final .eyebrow{justify-content:center}
+
+/* rodapé */
+.footer{background:var(--ink);border-top:1px solid var(--line);padding:56px 0 32px;font-size:16px;color:var(--on-dark-2)}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px;align-items:start}
+.foot-grid img{height:84px;width:auto;margin-bottom:14px}
+.footer h3{font-size:16px;text-transform:uppercase;letter-spacing:.12em;color:#fff;margin-bottom:12px}
+.footer a{text-decoration:none}
+.footer a:hover{color:#fff}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:14px}
+
+/* flutuante */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:none;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6)}
+.fab svg{width:32px;height:32px}
+
+/* animação */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* responsivo */
+@media (max-width:980px){
+  .nav{display:none}
+  .spec,.spec:nth-child(even){grid-template-columns:minmax(0,1fr)}
+  .spec-body{min-width:0}
+  .spec:nth-child(even) .spec-media{order:0}
+  .spec-media{min-height:230px}
+  .steps{grid-template-columns:1fr}
+  .diff-grid,.local-grid{grid-template-columns:1fr}
+  .diff-photo{aspect-ratio:16/11}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid > :first-child{grid-column:1/-1}
+}
+@media (max-width:720px){
+  body{font-size:18px}
+  .header .wrap{height:66px}
+  .brand img{height:44px}
+  .header .btn{display:none}
+  .fab{display:grid}
+  .hero{padding:110px 0 56px}
+  .hero-cta .btn{width:100%}
+  .btn{font-size:17px;padding:14px 20px}
+  .eyebrow{font-size:14px;letter-spacing:.12em}
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-item{padding:26px 10px}
+  .proof-item:nth-child(3){border-left:0}
+  .proof-item:nth-child(n+3){border-top:1px solid var(--line)}
+  .spec-num{font-size:60px}
+  .final .btn{width:100%}
+  .local-cta .btn{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column}
+  .footer{padding-bottom:110px}
+  .faq summary{font-size:19px;padding:20px}
+  .faq .answer{padding:0 20px 20px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.48-1.76-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.08 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.57-.34M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.03c0-5.2 4.24-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43M20.08 3.9A11.28 11.28 0 0 0 12.05.58C5.8.58.7 5.67.7 11.93c0 2 .52 3.95 1.52 5.67L.6 23.5l6.04-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.03"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 4v16M4 12h16"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="AutoPremier, voltar ao topo">
+      <img src="assets/logo-autopremier-dark.png" alt="Logo AutoPremier Serviços Automotivos" width="79" height="52">
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#como-funciona">Orçamento</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#endereco">Endereço</a>
+    </nav>
+    <a class="btn btn-red" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="topo">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1723099971299-3789db53604c?w=2000&q=75&auto=format&fit=crop" alt="Carro suspenso no elevador dentro de uma oficina mecânica" fetchpriority="high">
+  </div>
+  <div class="wrap">
+    <span class="eyebrow">Oficina mecânica ·&nbsp;<span style="white-space:nowrap">Afogados, Recife</span></span>
+    <h1>Seu carro em <em>boas&nbsp;mãos</em></h1>
+    <p class="lead">Especialistas em <strong>direção, motor e suspensão</strong> em Recife. Mais de 18 anos cuidando do seu carro.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Orçamento no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#especialidades">Ver especialidades</a>
+    </div>
+    <p class="hero-note"><svg aria-hidden="true"><use href="#i-check"/></svg>Um clique e você já fala com a oficina.</p>
+  </div>
+</section>
+
+<section class="proof" aria-label="AutoPremier em números">
+  <div class="proof-grid">
+    <div class="proof-item reveal">
+      <div class="proof-num">18<span>+</span></div>
+      <div class="proof-label">anos cuidando do seu carro</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num">4</div>
+      <div class="proof-label">especialidades da&nbsp;casa</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num">1</div>
+      <div class="proof-label">clique para pedir orçamento</div>
+    </div>
+    <div class="proof-item reveal">
+      <div class="proof-num">PE</div>
+      <div class="proof-label">em Afogados, no coração do Recife</div>
+    </div>
+  </div>
+</section>
+
+<section class="section carbon" id="especialidades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Especialidades</span>
+      <h2>O que o seu carro precisa, feito por&nbsp;quem&nbsp;entende</h2>
+      <p>Barulho na frente, volante pesado, motor falhando ou só a revisão em dia. Conte o que está acontecendo e a gente avalia.</p>
+    </div>
+
+    <div class="specs">
+      <article class="spec reveal">
+        <div class="spec-media">
+          <img src="https://images.unsplash.com/photo-1599474151975-1f978922fa02?w=1200&q=70&auto=format&fit=crop" alt="Mecânico trabalhando embaixo de um carro no elevador" loading="lazy">
+          <span class="spec-num" aria-hidden="true">01</span>
+        </div>
+        <div class="spec-body">
+          <div class="spec-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M12 14.2V21M9.9 11.3 3.4 9.6M14.1 11.3l6.5-1.7"/></svg>
+          </div>
+          <h3>Direção hidráulica</h3>
+          <p>Volante pesado, ruído ao virar, vazamento de fluido ou folga na direção? São sinais que pedem atenção antes de virar um problema maior.</p>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Avaliação do sistema de direção</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Vazamentos, ruídos e folgas</li>
+          </ul>
+          <a class="link-wa" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">Falar sobre direção<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="spec reveal">
+        <div class="spec-media">
+          <img src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?w=1200&q=70&auto=format&fit=crop" alt="Mecânico trabalhando no motor de um carro com o capô aberto" loading="lazy">
+          <span class="spec-num" aria-hidden="true">02</span>
+        </div>
+        <div class="spec-body">
+          <div class="spec-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h2V8h4V6h4v2h2l2 2h2v6h-2l-2 2H8l-2-2H4z"/><path d="M2 11v4M10 6V4h4v2"/></svg>
+          </div>
+          <h3>Motor</h3>
+          <p>Falhas, perda de força, aquecimento ou luz acesa no painel. O motor é o coração do carro e merece diagnóstico cuidadoso.</p>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Diagnóstico de falhas e ruídos</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Reparos com o carro avaliado de perto</li>
+          </ul>
+          <a class="link-wa" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">Falar sobre motor<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="spec reveal">
+        <div class="spec-media">
+          <img src="https://images.unsplash.com/photo-1640021042525-5610f9f75444?w=1200&q=70&auto=format&fit=crop" alt="Molas e amortecedores da suspensão de um carro" loading="lazy">
+          <span class="spec-num" aria-hidden="true">03</span>
+        </div>
+        <div class="spec-body">
+          <div class="spec-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8M8 22h8M12 2v2M12 20v2"/><path d="M8 5.5l8 1.5-8 2 8 1.5-8 2 8 1.5-8 2 8 1.5"/></svg>
+          </div>
+          <h3>Suspensão</h3>
+          <p>Batidas em buraco, carro puxando para um lado ou balançando demais. Suspensão em dia é conforto e segurança no dia a dia do Recife.</p>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Amortecedores, molas e buchas</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ruídos e instabilidade ao rodar</li>
+          </ul>
+          <a class="link-wa" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">Falar sobre suspensão<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="spec reveal">
+        <div class="spec-media">
+          <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1200&q=70&auto=format&fit=crop" alt="Carro com capô aberto passando por revisão na oficina" loading="lazy">
+          <span class="spec-num" aria-hidden="true">04</span>
+        </div>
+        <div class="spec-body">
+          <div class="spec-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="18" rx="2"/><path d="M9 3.5V2h6v1.5M8.5 10l1.5 1.5 3-3M8.5 16l1.5 1.5 3-3M15 10.5h1M15 16.5h1"/></svg>
+          </div>
+          <h3>Revisão preventiva</h3>
+          <p>A melhor forma de evitar susto na estrada é olhar antes. Uma revisão bem feita mostra o que precisa de atenção agora e o que pode esperar.</p>
+          <ul>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Checagem geral do veículo</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Orientação clara sobre o que fazer</li>
+          </ul>
+          <a class="link-wa" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">Agendar revisão<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section how on-light" id="como-funciona">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Orçamento pelo WhatsApp</span>
+      <h2>Simples assim, em três&nbsp;passos</h2>
+      <p>Sem fila de telefone e sem enrolação. Você conversa direto com a oficina.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-top">
+          <span class="step-n">01</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4.5"/></svg>
+        </div>
+        <h3>Chame&nbsp;no&nbsp;WhatsApp</h3>
+        <p>Toque no botão e mande uma mensagem. A conversa já abre pronta.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-top">
+          <span class="step-n">02</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2.5h5L16 6"/></svg>
+        </div>
+        <h3>Conte o que&nbsp;acontece</h3>
+        <p>Diga o modelo do carro e o sintoma. Se puder, mande foto ou um vídeo do barulho.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-top">
+          <span class="step-n">03</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>
+        </div>
+        <h3>Combine a&nbsp;avaliação</h3>
+        <p>A gente orienta os próximos passos e marca o melhor horário para ver o carro.</p>
+      </div>
+    </div>
+    <div class="how-cta reveal">
+      <a class="btn btn-red" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Começar meu orçamento
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="diferenciais">
+  <div class="wrap diff-grid">
+    <div class="diff-photo reveal">
+      <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1100&q=70&auto=format&fit=crop" alt="Mãos de mecânico usando chave em peça do motor" loading="lazy">
+      <div class="diff-badge"><strong>18+</strong><span>anos de oficina</span></div>
+    </div>
+    <div>
+      <div class="section-head reveal" style="margin-bottom:24px">
+        <span class="eyebrow">Por que a AutoPremier</span>
+        <h2>Mão firme e olho&nbsp;treinado</h2>
+      </div>
+      <div class="diff-list">
+        <div class="diff reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8 7 22l5-3 5 3-1.5-8.2"/></svg>
+          <div><h3>Mais de 18 anos de estrada</h3><p>Quase duas décadas cuidando de carros. Isso é olho treinado para achar o problema certo.</p></div>
+        </div>
+        <div class="diff reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+          <div><h3>Foco no que importa</h3><p>Direção, motor e suspensão são a especialidade da casa, não um serviço a mais na lista.</p></div>
+        </div>
+        <div class="diff reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+          <div><h3>Conversa direta</h3><p>Você fala com a oficina pelo WhatsApp e entende o que vai ser feito no seu carro.</p></div>
+        </div>
+        <div class="diff reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.5V5l7-2.5L19 5v5.5C19 16.5 12 21 12 21z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><h3>Prevenção antes do prejuízo</h3><p>Revisão preventiva para você rodar tranquilo e evitar parar no meio do caminho.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="duvidas">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Antes de trazer o&nbsp;seu&nbsp;carro</h2>
+    </div>
+    <div class="faq-list">
+      <details class="reveal">
+        <summary>Quanto tempo leva o serviço?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">Depende do serviço e da disponibilidade das peças. Depois de avaliar o carro, a oficina informa o prazo pelo WhatsApp.</div>
+      </details>
+      <details class="reveal">
+        <summary>O serviço tem garantia?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">As condições de garantia são combinadas junto com o orçamento. Pergunte pelo WhatsApp sobre o serviço que você precisa.</div>
+      </details>
+      <details class="reveal">
+        <summary>Quais as formas de pagamento?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">Consulte as formas de pagamento disponíveis pelo WhatsApp antes de trazer o carro.</div>
+      </details>
+      <details class="reveal">
+        <summary>Dá para adiantar o orçamento por foto ou vídeo?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">Foto e vídeo ajudam a entender o problema e a agilizar a conversa. O diagnóstico certo, porém, é feito com o carro na oficina.</div>
+      </details>
+      <details class="reveal">
+        <summary>Preciso agendar?<span class="plus"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="answer">O ideal é chamar antes no WhatsApp para combinar o melhor horário e evitar espera.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section carbon" id="endereco">
+  <div class="wrap local-grid">
+    <div class="reveal">
+      <span class="eyebrow">Onde estamos</span>
+      <h2 style="font-size:clamp(36px,5.2vw,60px);text-transform:uppercase;margin-top:16px">Em Afogados, fácil de&nbsp;chegar</h2>
+      <div class="info-list">
+        <div class="info">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><h3>Endereço</h3><p>Rua São Miguel, 532 · Afogados, Recife/PE</p></div>
+        </div>
+        <div class="info">
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><h3>Horário</h3><p>Consulte os horários pelo WhatsApp</p></div>
+        </div>
+        <div class="info">
+          <span class="ico" aria-hidden="true"><svg aria-hidden="true" style="width:24px;height:24px"><use href="#i-wa"/></svg></span>
+          <div><h3>WhatsApp</h3><p><a href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">(81) 98172-1796</a></p></div>
+        </div>
+      </div>
+      <div class="local-cta">
+        <a class="btn btn-red" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Rua%20S%C3%A3o%20Miguel%2C%20532%2C%20Afogados%2C%20Recife%20PE" target="_blank" rel="noopener">Abrir no mapa</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="Mapa: Rua São Miguel, 532, Afogados, Recife" src="https://maps.google.com/maps?q=Rua%20S%C3%A3o%20Miguel%2C%20532%2C%20Afogados%2C%20Recife%20PE&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="final-bg">
+    <img src="https://images.unsplash.com/photo-1652852592938-15bf8c50ab6d?w=1800&q=70&auto=format&fit=crop" alt="" loading="lazy">
+  </div>
+  <div class="wrap">
+    <span class="eyebrow">Orçamento em um clique</span>
+    <h2>O seu carro&nbsp;merece quem&nbsp;entende&nbsp;dele</h2>
+    <p>Conte o que está acontecendo e receba a orientação da AutoPremier pelo WhatsApp.</p>
+    <a class="btn btn-red" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento agora
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/logo-autopremier-dark.png" alt="Logo AutoPremier Serviços Automotivos" width="128" height="84" loading="lazy">
+        <p>AutoPremier Serviços Automotivos. Mais de 18 anos cuidando do seu carro em Recife.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener">WhatsApp (81) 98172-1796</a></li>
+          <li><a href="https://instagram.com/autopremieroficina" target="_blank" rel="noopener">Instagram @autopremieroficina</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Endereço</h3>
+        <ul>
+          <li>Rua São Miguel, 532</li>
+          <li>Afogados, Recife/PE</li>
+          <li>Horários: consulte pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="ano">2026</span> AutoPremier · Oficina mecânica em Recife</span>
+      <span>Direção&nbsp;hidráulica · Motor · Suspensão · Revisão&nbsp;preventiva</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5581981721796?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações." target="_blank" rel="noopener" aria-label="Falar com a AutoPremier no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
+
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

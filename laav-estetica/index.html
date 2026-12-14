@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LAAV Estética Avançada — Estética facial, corporal e depilação a laser em Boa Viagem, Recife</title>
+<meta name="description" content="LAAV Estética Avançada em Boa Viagem, Recife/PE: estética facial, estética corporal, depilação a laser e avaliação personalizada. +20 anos de experiência e +70 mil atendimentos. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#3a1a0e">
+<link rel="icon" href="assets/logo-laav.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="assets/logo-laav.jpg">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="LAAV Estética Avançada — Boa Viagem, Recife">
+<meta property="og:description" content="Estética facial e corporal e depilação a laser em Boa Viagem. +20 anos de experiência, +70 mil atendimentos.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1702312686957-572286d28e11?w=1200&h=630&fit=crop&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "LAAV Estética Avançada",
+  "description": "Estética facial, estética corporal, depilação a laser e avaliação personalizada em Boa Viagem, Recife.",
+  "telephone": "+55 81 99702-6577",
+  "url": "https://movatak23.github.io/sites-recife/laav-estetica/",
+  "image": "https://movatak23.github.io/sites-recife/laav-estetica/assets/logo-laav.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Boa Viagem",
+    "addressLocality": "Recife",
+    "addressRegion": "PE",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Recife",
+  "sameAs": ["https://instagram.com/laavestetica"]
+}
+</script>
+
+<style>
+:root{
+  --bg:#f8f2eb;
+  --paper:#fcf9f5;
+  --sand:#efe3d6;
+  --nude:#e6d2c0;
+  --peach:#f5dbc0;
+  --ink:#2a160d;
+  --text:#4b3428;
+  --muted:#6f5647;
+  --espresso:#3a1a0e;
+  --espresso-2:#4a2516;
+  --gold:#b0894f;
+  --gold-text:#7b5a2e;
+  --line:rgba(176,137,79,.45);
+  --serif:"Fraunces", "Playfair Display", Georgia, serif;
+  --sans:"Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1200px;
+  --pad:clamp(20px,5vw,48px);
+  --radius:2px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em;font-variation-settings:"opsz" 120}
+h1 em,h2 em{font-style:italic;font-weight:300;color:var(--espresso-2)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-text);margin-bottom:22px}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--gold)}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:12px;top:12px;z-index:100;background:var(--espresso);color:#fff;padding:10px 16px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border-radius:999px;font-family:var(--sans);font-weight:600;font-size:15px;letter-spacing:.02em;text-decoration:none;transition:background .25s,color .25s,border-color .25s,transform .25s;cursor:pointer;border:1px solid transparent}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--espresso);color:var(--peach)}
+.btn-primary:hover{background:var(--espresso-2);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(58,26,14,.35);color:var(--espresso)}
+.btn-ghost:hover{border-color:var(--espresso);background:rgba(58,26,14,.04)}
+.btn-light{background:var(--peach);color:var(--espresso)}
+.btn-light:hover{background:#fbe8d4;transform:translateY(-1px)}
+
+/* Header */
+.header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,backdrop-filter .3s}
+.header.scrolled{background:rgba(248,242,235,.88);backdrop-filter:saturate(1.2) blur(12px);-webkit-backdrop-filter:saturate(1.2) blur(12px);box-shadow:0 1px 0 var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.brand span{font-family:var(--serif);font-size:19px;color:var(--ink);letter-spacing:.02em;display:none}
+.nav{display:none;gap:28px}
+.nav a{font-size:14px;font-weight:500;text-decoration:none;color:var(--text);position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.header .btn{min-height:44px;padding:10px 18px;font-size:14px}
+.header .btn .lbl-long{display:none}
+@media (min-width:640px){.brand span{display:inline}.header .btn .lbl-long{display:inline}.header .btn .lbl-short{display:none}}
+@media (min-width:1100px){.nav{display:flex}}
+.nav a,.brand span,.header .btn{white-space:nowrap}
+
+/* Hero */
+.hero{padding:112px 0 64px;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:44px;align-items:center}
+.hero h1{font-size:clamp(44px,10.5vw,96px);margin-bottom:24px}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:30em;margin-bottom:34px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;padding-top:26px;border-top:1px solid var(--line);max-width:460px}
+.hero-meta div{font-size:13px;color:var(--muted);line-height:1.4}
+.hero-meta strong{display:block;font-family:var(--serif);font-weight:400;font-size:30px;color:var(--ink);letter-spacing:-.01em}
+.hero-media{position:relative;justify-self:center;width:calc(100% - 16px);max-width:520px;margin-left:16px}
+.arch{position:relative;border-radius:999px 999px 4px 4px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,var(--nude),#d9bda6)}
+.arch img{width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(.92) contrast(.98)}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(245,219,192,.08),rgba(58,26,14,.12));pointer-events:none}
+.hero-media .frame{position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold);border-radius:999px 999px 4px 4px;pointer-events:none;z-index:-1}
+.hero-media .seal{position:absolute;right:-6px;bottom:28px;width:112px;height:112px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 18px 40px -18px rgba(58,26,14,.35)}
+.seal svg{width:100%;height:100%;animation:spin 28s linear infinite}
+.seal img{position:absolute;width:54px;height:54px;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.seal svg{animation:none}}
+@media (min-width:900px){
+  .hero{padding:150px 0 96px}
+  .hero-grid{grid-template-columns:1.08fr .92fr;gap:72px}
+  .hero-media{justify-self:end;width:100%;margin-left:0}
+}
+
+/* Proof strip */
+.proof{background:var(--espresso);color:var(--peach);padding:34px 0}
+.proof ul{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.proof li{display:flex;align-items:center;gap:16px}
+.proof svg{width:30px;height:30px;color:var(--gold);flex:none}
+.proof b{font-family:var(--serif);font-weight:400;font-size:26px;color:#fff3e6;margin-right:6px}
+.proof span{font-size:15px;color:rgba(245,219,192,.85)}
+@media (min-width:800px){.proof ul{grid-template-columns:repeat(3,1fr)}.proof li{justify-content:center}.proof li+li{border-left:1px solid rgba(176,137,79,.35)}}
+
+/* Section base */
+section{scroll-margin-top:80px}
+.section{padding:clamp(80px,11vw,140px) 0}
+.section-head{max-width:640px;margin-bottom:56px}
+.section-head h2{font-size:clamp(36px,6.4vw,60px);margin-bottom:18px}
+.section-head p{color:var(--muted);font-size:18px}
+
+/* Treatments list */
+.treat-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.treat{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;padding:34px 0;border-bottom:1px solid var(--line);position:relative}
+.treat .num{font-family:var(--serif);font-style:italic;font-weight:300;font-size:22px;color:var(--gold-text);padding-top:8px}
+.treat h3{font-size:clamp(30px,5vw,46px);margin-bottom:10px}
+.treat p{color:var(--muted);max-width:34em;margin-bottom:16px}
+.treat .pic{grid-column:1/-1;margin-top:10px;aspect-ratio:16/10;border-radius:var(--radius);overflow:hidden;background:var(--nude)}
+.treat .pic img{width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(.9);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.treat:hover .pic img{transform:scale(1.04)}
+.link-wa{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--espresso);text-decoration:none;padding:8px 0;border-bottom:1px solid var(--gold)}
+.link-wa svg{width:16px;height:16px;transition:transform .25s}
+.link-wa:hover svg{transform:translateX(4px)}
+@media (min-width:900px){
+  .treat{grid-template-columns:90px 1fr 300px;gap:0 40px;align-items:center;padding:44px 0}
+  .treat .num{align-self:start;padding-top:14px;font-size:26px}
+  .treat .pic{grid-column:auto;margin:0;aspect-ratio:4/3}
+}
+
+/* About */
+.about{background:var(--paper)}
+.about-grid{display:grid;gap:48px;align-items:center}
+.about-media{position:relative}
+.about-media .img{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);background:var(--nude)}
+.about-media img{width:100%;height:100%;object-fit:cover;filter:sepia(.15) saturate(.9)}
+.about-media .tag{position:absolute;left:-1px;bottom:-1px;background:var(--espresso);color:var(--peach);padding:22px 26px;max-width:240px}
+.about-media .tag strong{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:#fff3e6}
+.about-media .tag span{font-size:13px;letter-spacing:.06em}
+.about h2{font-size:clamp(34px,5.6vw,54px);margin-bottom:24px}
+.about .body p{color:var(--muted)}
+.pillars{list-style:none;padding:0;margin:34px 0 36px;display:grid;gap:20px}
+.pillars li{display:grid;grid-template-columns:40px 1fr;gap:16px;align-items:start}
+.pillars svg{width:36px;height:36px;color:var(--gold-text)}
+.pillars b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.pillars span{font-size:15px;color:var(--muted)}
+@media (min-width:900px){.about-grid{grid-template-columns:.9fr 1.1fr;gap:96px}}
+
+/* Steps */
+.steps{display:grid;gap:0;counter-reset:s;border-top:1px solid var(--line)}
+.step{padding:34px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:64px 1fr;gap:18px}
+.step .n{font-family:var(--serif);font-weight:300;font-size:52px;line-height:1;color:var(--gold)}
+.step h3{font-size:26px;margin-bottom:8px}
+.step p{color:var(--muted);margin:0}
+@media (min-width:900px){
+  .steps{grid-template-columns:repeat(3,1fr);border-top:0}
+  .step{grid-template-columns:1fr;border-bottom:0;border-top:1px solid var(--line);padding:36px 36px 0 0}
+  .step+.step{padding-left:36px;border-left:1px solid var(--line)}
+  .step .n{font-size:64px;margin-bottom:12px}
+}
+.steps-cta{margin-top:48px}
+
+/* FAQ */
+.faq{background:var(--sand)}
+.faq-grid{display:grid;gap:40px}
+@media (min-width:900px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:80px}}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--serif);font-size:clamp(20px,2.6vw,24px);color:var(--ink);line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{flex:none;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;position:relative;transition:transform .3s,background .3s}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:var(--espresso);transform:translate(-50%,-50%)}
+.faq summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.faq details[open] .pm{background:var(--espresso)}
+.faq details[open] .pm::before,.faq details[open] .pm::after{background:var(--peach)}
+.faq details[open] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.faq .answer{padding:0 52px 26px 0;color:var(--muted)}
+.faq .answer a{color:var(--espresso);font-weight:600}
+
+/* Location */
+.loc-grid{display:grid;gap:40px;align-items:stretch}
+@media (min-width:900px){.loc-grid{grid-template-columns:.85fr 1.15fr;gap:72px}}
+.loc-info h2{font-size:clamp(34px,5.6vw,52px);margin-bottom:22px}
+.loc-list{list-style:none;padding:0;margin:0 0 32px}
+.loc-list li{display:grid;grid-template-columns:28px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.loc-list svg{width:22px;height:22px;color:var(--gold-text);margin-top:3px}
+.loc-list b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.loc-list a{text-decoration:none}
+.loc-list a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.map{min-height:360px;border-radius:var(--radius);overflow:hidden;background:var(--nude) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 40L40 0' stroke='%23d6bfa9' stroke-width='1'/%3E%3C/svg%3E");position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.3) saturate(.75) contrast(.95)}
+
+/* Final CTA */
+.final{background:var(--espresso);color:var(--peach);text-align:left;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border:1px solid rgba(176,137,79,.4);border-radius:50%}
+.final::after{content:"";position:absolute;right:-120px;top:-120px;width:400px;height:400px;border:1px solid rgba(176,137,79,.25);border-radius:50%}
+.final .wrap{position:relative;z-index:1}
+.final .eyebrow{color:var(--gold)}
+.final h2{color:#fff3e6;font-size:clamp(40px,7.5vw,80px);max-width:12em;margin-bottom:24px}
+.final h2 em{color:var(--peach)}
+.final p{max-width:32em;font-size:18px;color:rgba(245,219,192,.85);margin-bottom:36px}
+
+/* Footer */
+.footer{background:#2a1209;color:rgba(245,219,192,.8);padding:64px 0 calc(32px + env(safe-area-inset-bottom));font-size:15px}
+.footer-grid{display:grid;gap:36px}
+@media (min-width:800px){.footer-grid{grid-template-columns:1.3fr 1fr 1fr}}
+.footer .brand img{width:76px;height:76px;box-shadow:0 0 0 1px rgba(176,137,79,.5)}
+.footer .brand span{display:inline;color:#fff3e6;font-size:22px}
+.footer h4{font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:6px 0 16px;font-weight:600}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:10px}
+.footer a{text-decoration:none;color:rgba(245,219,192,.9)}
+.footer a:hover{color:#fff3e6;text-decoration:underline;text-decoration-color:var(--gold)}
+.footer .legal{margin-top:48px;padding-top:24px;border-top:1px solid rgba(176,137,79,.25);font-size:13px;color:rgba(245,219,192,.55);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:62px;height:62px;border-radius:50%;background:var(--espresso);color:var(--peach);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(58,26,14,.6),0 0 0 1px rgba(176,137,79,.5);transform:translateY(120px);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.fab.show{transform:none}
+.fab svg{width:30px;height:30px}
+@media (min-width:900px){.fab{display:none}}
+
+/* Reveal animations */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}.js .reveal.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-years" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><circle cx="16" cy="16" r="12.5"/><path d="M16 8v8l5 3"/><path d="M16 1.5v2M16 28.5v2M1.5 16h2M28.5 16h2"/></g></symbol>
+  <symbol id="i-hands" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27s-10-5.6-10-13a5.5 5.5 0 0 1 10-3.2A5.5 5.5 0 0 1 26 14c0 7.4-10 13-10 13Z"/><path d="M11 14.5c1.2 1.6 3 2.5 5 2.5s3.8-.9 5-2.5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 29s9-8.2 9-15.5a9 9 0 0 0-18 0C7 20.8 16 29 16 29Z"/><circle cx="16" cy="13.5" r="3.2"/></g></symbol>
+  <symbol id="i-eye" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18s5.5-9 15-9 15 9 15 9-5.5 9-15 9S3 18 3 18Z"/><circle cx="18" cy="18" r="4.5"/></g></symbol>
+  <symbol id="i-person" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="12" r="5.5"/><path d="M7 31c1.4-6 5.6-9 11-9s9.6 3 11 9"/></g></symbol>
+  <symbol id="i-leaf" viewBox="0 0 36 36"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28C8 15 16 7 30 6c-.5 14-8.5 22-22 22Z"/><path d="M8 28 21 15"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-1.9 1.3a10.5 10.5 0 0 0 5.5 5.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+</svg>
+
+<header class="header" id="topo">
+  <div class="wrap">
+    <a class="brand" href="#topo" aria-label="LAAV Estética Avançada — início">
+      <img src="assets/logo-laav.jpg" alt="Logo LAAV Estética Avançada" width="48" height="48">
+      <span>LAAV Estética</span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como agendar</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#onde-estamos">Onde estamos</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>
+      <span class="lbl-long">Agendar pelo WhatsApp</span><span class="lbl-short">Agendar</span>
+    </a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow reveal">Estética avançada — Boa Viagem, Recife</span>
+        <h1 id="hero-title" class="reveal d1">Sua beleza, nossa <em>especialidade.</em></h1>
+        <p class="lead reveal d2">Estética facial e corporal e depilação a laser em Boa Viagem — com o cuidado de quem já fez mais de 70 mil atendimentos e conhece a pele de perto.</p>
+        <div class="hero-ctas reveal d2">
+          <a class="btn btn-primary" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-wa"/></svg> Agendar minha avaliação
+          </a>
+          <a class="btn btn-ghost" href="#tratamentos">Ver tratamentos</a>
+        </div>
+        <div class="hero-meta reveal d3">
+          <div><strong>+20 anos</strong>de experiência</div>
+          <div><strong>+70 mil</strong>atendimentos</div>
+        </div>
+      </div>
+      <div class="hero-media reveal d2">
+        <span class="frame" aria-hidden="true"></span>
+        <div class="arch">
+          <img src="https://images.unsplash.com/photo-1702312686957-572286d28e11?w=900&q=80&auto=format&fit=crop"
+               srcset="https://images.unsplash.com/photo-1702312686957-572286d28e11?w=600&q=78&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1702312686957-572286d28e11?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1702312686957-572286d28e11?w=1300&q=80&auto=format&fit=crop 1300w"
+               sizes="(min-width:900px) 520px, 92vw"
+               alt="Mulher de pele iluminada tocando o rosto com delicadeza" width="900" height="1125" fetchpriority="high">
+        </div>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-family="Manrope, sans-serif" font-size="9.4" letter-spacing="3.2" fill="#7b5a2e"><textPath href="#circ">LAAV • ESTÉTICA AVANÇADA • BOA VIAGEM • </textPath></text></svg>
+          <img src="assets/logo-laav.jpg" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <div class="proof" role="region" aria-label="Nossa trajetória">
+    <ul class="wrap">
+      <li class="reveal"><svg aria-hidden="true"><use href="#i-years"/></svg><div><b>+20 anos</b><span>de experiência em estética</span></div></li>
+      <li class="reveal d1"><svg aria-hidden="true"><use href="#i-hands"/></svg><div><b>+70 mil</b><span>atendimentos realizados</span></div></li>
+      <li class="reveal d2"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Boa Viagem</b><span>Recife — PE</span></div></li>
+    </ul>
+  </div>
+
+  <!-- TREATMENTS -->
+  <section class="section" id="tratamentos" aria-labelledby="t-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Tratamentos</span>
+        <h2 id="t-title" class="reveal d1">Cada pele pede <em>um caminho.</em></h2>
+        <p class="reveal d2">Quatro frentes de cuidado, sempre indicadas depois de conhecer você. Nada de protocolo de prateleira.</p>
+      </div>
+
+      <ol class="treat-list">
+        <li class="treat reveal">
+          <span class="num">01</span>
+          <div>
+            <h3>Estética facial</h3>
+            <p>Cuidados para o rosto pensados a partir da sua pele — textura, viço, sinais do tempo. O plano respeita o que ela pede agora, não o que está na moda.</p>
+            <a class="link-wa" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Quero cuidar do meu rosto <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f?w=700&q=78&auto=format&fit=crop" alt="Tratamento facial com máscara cremosa aplicada no rosto" width="700" height="525"></div>
+        </li>
+        <li class="treat reveal">
+          <span class="num">02</span>
+          <div>
+            <h3>Estética corporal</h3>
+            <p>Tratamentos para o corpo alinhados aos seus objetivos e à sua rotina. Você entende o que será feito, por que e o que esperar de cada etapa.</p>
+            <a class="link-wa" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Quero saber do corporal <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=700&q=78&auto=format&fit=crop" alt="Mãos de profissional realizando tratamento corporal nas costas" width="700" height="525"></div>
+        </li>
+        <li class="treat reveal">
+          <span class="num">03</span>
+          <div>
+            <h3>Depilação a laser</h3>
+            <p>Para quem cansou de lâmina, cera e pelo encravado. Mais praticidade no dia a dia e pele lisa por muito mais tempo — sessões no seu ritmo.</p>
+            <a class="link-wa" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Quero começar o laser <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1700760933574-9f0f4ea9aa3b?w=700&q=78&auto=format&fit=crop" alt="Aparelho de depilação a laser sendo usado na perna" width="700" height="525"></div>
+        </li>
+        <li class="treat reveal">
+          <span class="num">04</span>
+          <div>
+            <h3>Avaliação personalizada</h3>
+            <p>É por aqui que tudo começa. Uma conversa sem pressa e uma análise cuidadosa para montar o plano certo para você — e só o que faz sentido para você.</p>
+            <a class="link-wa" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Agendar minha avaliação <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="pic"><img loading="lazy" src="https://images.unsplash.com/photo-1761718209835-c8586b7dcac0?w=700&q=78&auto=format&fit=crop" alt="Profissional aplicando produto no rosto com pincel durante atendimento" width="700" height="525"></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="sobre" aria-labelledby="a-title">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=78&auto=format&fit=crop" alt="Ambiente calmo de atendimento em estética, com cliente relaxada" width="900" height="1125"></div>
+        <div class="tag"><strong>+20</strong><span>anos dedicados à estética</span></div>
+      </div>
+      <div class="body">
+        <span class="eyebrow reveal">Sobre a especialista</span>
+        <h2 id="a-title" class="reveal d1">Duas décadas olhando a pele <em>de perto.</em></h2>
+        <p class="reveal d2">A LAAV nasceu da experiência de quem passou mais de 20 anos cuidando de pessoas — e somou, nesse caminho, mais de 70 mil atendimentos. Esse olhar treinado é o que faz diferença na hora de indicar o tratamento certo.</p>
+        <p class="reveal d2">Aqui, você não é mais um horário na agenda. É escutada, avaliada e acompanhada em cada etapa, em Boa Viagem.</p>
+        <ul class="pillars">
+          <li class="reveal"><svg aria-hidden="true"><use href="#i-eye"/></svg><div><b>Avaliação antes de tudo</b><span>Nenhum protocolo começa sem entender sua pele e seus objetivos.</span></div></li>
+          <li class="reveal d1"><svg aria-hidden="true"><use href="#i-person"/></svg><div><b>Atendimento individual</b><span>Tempo e atenção para você — sem pressa, sem linha de produção.</span></div></li>
+          <li class="reveal d2"><svg aria-hidden="true"><use href="#i-leaf"/></svg><div><b>Indicação honesta</b><span>Você ouve o que realmente faz sentido para o seu caso.</span></div></li>
+        </ul>
+        <a class="btn btn-primary reveal" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Conversar com a especialista</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section" id="como-funciona" aria-labelledby="h-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Como agendar</span>
+        <h2 id="h-title" class="reveal d1">Três passos até o <em>seu horário.</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="n">1</span><div><h3>Chame no WhatsApp</h3><p>Conte o que você quer tratar ou tire suas dúvidas. A resposta vem de gente, não de robô.</p></div></div>
+        <div class="step reveal d1"><span class="n">2</span><div><h3>Marque sua avaliação</h3><p>Escolha o dia e o horário que cabem na sua rotina — consulte as datas disponíveis pelo WhatsApp.</p></div></div>
+        <div class="step reveal d2"><span class="n">3</span><div><h3>Comece o tratamento</h3><p>Com o plano definido na avaliação, você sabe exatamente o que vai fazer e por quê.</p></div></div>
+      </div>
+      <div class="steps-cta reveal">
+        <a class="btn btn-primary" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Dar o primeiro passo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="duvidas" aria-labelledby="f-title">
+    <div class="wrap faq-grid">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow reveal">Dúvidas frequentes</span>
+        <h2 id="f-title" class="reveal d1">Antes de <em>agendar.</em></h2>
+        <p class="reveal d2">Não encontrou sua pergunta? Mande no WhatsApp — a gente responde.</p>
+      </div>
+      <div class="reveal d1">
+        <details>
+          <summary>Preciso fazer avaliação antes do tratamento?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">A avaliação é o ponto de partida. É nela que a especialista entende sua pele, seus objetivos e indica o caminho certo — assim você não investe no que não precisa.</div>
+        </details>
+        <details>
+          <summary>Quanto custa cada tratamento?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">Os valores dependem do plano indicado para você. Chame no <a href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a> e peça as informações do tratamento que te interessa.</div>
+        </details>
+        <details>
+          <summary>Quantas sessões vou precisar?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">Varia de pessoa para pessoa e de tratamento para tratamento. Depois da avaliação, você sai sabendo o plano indicado para o seu caso.</div>
+        </details>
+        <details>
+          <summary>Quais são os horários de atendimento?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">Consulte os horários disponíveis pelo <a href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp</a> — a gente encontra o melhor encaixe para a sua rotina.</div>
+        </details>
+        <details>
+          <summary>Onde fica a LAAV?<span class="pm" aria-hidden="true"></span></summary>
+          <div class="answer">Em Boa Viagem, Recife/PE. O endereço completo e as orientações de como chegar são enviados no WhatsApp quando você agenda.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="section" id="onde-estamos" aria-labelledby="l-title">
+    <div class="wrap loc-grid">
+      <div class="loc-info">
+        <span class="eyebrow reveal">Onde estamos</span>
+        <h2 id="l-title" class="reveal d1">Em Boa Viagem, <em>pertinho de você.</em></h2>
+        <ul class="loc-list reveal d2">
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b>Endereço</b>Boa Viagem — Recife/PE<br><small>Endereço completo enviado pelo WhatsApp</small></div></li>
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><div><b>WhatsApp</b><a href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">(81) 99702-6577</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Horários</b>Consulte horários pelo WhatsApp</div></li>
+          <li><svg aria-hidden="true"><use href="#i-insta"/></svg><div><b>Instagram</b><a href="https://instagram.com/laavestetica" target="_blank" rel="noopener">@laavestetica</a></div></li>
+        </ul>
+        <a class="btn btn-primary reveal" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Pedir o endereço</a>
+      </div>
+      <div class="map reveal d1">
+        <iframe title="Mapa de Boa Viagem, Recife" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Boa+Viagem,+Recife+-+PE&z=14&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section final" aria-labelledby="c-title">
+    <div class="wrap">
+      <span class="eyebrow reveal">Agende sua avaliação</span>
+      <h2 id="c-title" class="reveal d1">Sua pele merece <em>um olhar experiente.</em></h2>
+      <p class="reveal d2">Mais de 20 anos e 70 mil atendimentos depois, o primeiro passo continua o mesmo: uma conversa. Chame a LAAV no WhatsApp e marque seu horário.</p>
+      <a class="btn btn-light reveal d2" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg> Falar com a LAAV agora</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#topo"><img src="assets/logo-laav.jpg" alt="Logo LAAV Estética Avançada" width="76" height="76" loading="lazy"><span>LAAV Estética Avançada</span></a>
+        <p style="margin-top:18px;max-width:22em">Estética facial e corporal e depilação a laser em Boa Viagem, Recife. +20 anos de experiência.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">WhatsApp — (81) 99702-6577</a></li>
+          <li><a href="https://instagram.com/laavestetica" target="_blank" rel="noopener">Instagram — @laavestetica</a></li>
+          <li>Boa Viagem — Recife/PE</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#sobre">Sobre a especialista</a></li>
+          <li><a href="#como-funciona">Como agendar</a></li>
+          <li><a href="#duvidas">Dúvidas frequentes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="ano">2026</span> LAAV Estética Avançada — Boa Viagem, Recife/PE</span>
+      <span><a href="https://instagram.com/laavestetica" target="_blank" rel="noopener">@laavestetica</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5581997026577?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar com a LAAV pelo WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
+
+<script>
+(function(){
+  var header=document.querySelector('.header'), fab=document.querySelector('.fab');
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    header.classList.toggle('scrolled',y>20);
+    fab.classList.toggle('show',y>420);
+  }
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);} });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  els.forEach(function(e){io.observe(e)});
+
+  // Fallback de imagem: mantém o fundo elegante se a foto falhar
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error',function(){ img.style.visibility='hidden'; });
+  });
+  document.getElementById('ano').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
